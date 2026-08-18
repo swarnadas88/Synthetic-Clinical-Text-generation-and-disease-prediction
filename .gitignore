@@ -1,0 +1,12 @@
+venv/
+model/
+models/
+data/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.pt
+*.safetensors
+*.json
+database.db

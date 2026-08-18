@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthcare AI System</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🩺 Healthcare AI System</h1>
+
+    <!-- Input -->
+    <textarea id="inputText" placeholder="Enter symptoms (e.g., fever, cough)"></textarea>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button type="button" onclick="generateText()">Generate Clinical Note</button>
+        <button type="button" onclick="predictDisease()">Predict Disease</button>
+        <button type="button" onclick="predictOutcome()">Predict Risk</button>
+        <button type="button" onclick="fullAnalysis()">Full Analysis</button>
+        <button type="button" onclick="startVoiceInput()">🎤 Speak Symptoms</button>
+        <button type="button" onclick="loadHistory()">View History</button>
+    </div>
+
+    <!-- Output -->
+    <div class="output">
+        <h3>Generated Clinical Note:</h3>
+        <p id="generatedText"></p>
+
+        <h3>Predicted Disease:</h3>
+        <p id="diseaseResult"></p>
+
+        <h3>Risk Level:</h3>
+        <p id="riskResult"></p>
+
+        <!-- ✅ Recommendations -->
+        <h3>Recommendations:</h3>
+        <ul id="recommendations"></ul>
+    </div>
+
+    <!-- History -->
+    <div class="history">
+        <h3>History:</h3>
+        <div id="history"></div>
+    </div>
+
+    <!-- Trend Chart -->
+    <div class="trend-chart">
+        <h3>Risk + Symptom Trend Over Time</h3>
+        <canvas id="riskChart" width="400" height="200"></canvas>
+    </div>
+</div>
+
+<!-- ✅ ONLY CHANGE: External JS file -->
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    background: linear-gradient(135deg, #0f2027, #2c5364);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    width: 480px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0f2027;
+}
+
+/* TEXTAREA */
+textarea {
+    width: 100%;
+    height: 90px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    resize: none;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #00c6ff;
+    box-shadow: 0 0 5px rgba(0,198,255,0.4);
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 15px;
+    text-align: center;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 13px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: linear-gradient(135deg, #0072ff, #00c6ff);
+}
+
+/* OUTPUT */
+.output {
+    margin-top: 20px;
+}
+
+.output h3 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.output p {
+    background: #f1f9ff;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    border-left: 4px solid #00c6ff;
+}
+
+/* HISTORY */
+.history {
+    margin-top: 20px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.history h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.history div {
+    background: #eef7ff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    border-left: 4px solid #0072ff;
+}
+
+/* SCROLLBAR */
+.history::-webkit-scrollbar {
+    width: 6px;
+}
+
+.history::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 10px;
+}
+
+/* TREND CHART */
+.trend-chart {
+    margin-top: 30px;
+    background: #f4faff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ----------------------------- */
+/* ✅ RECOMMENDATIONS STYLE */
+/* ----------------------------- */
+#recommendations {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+#recommendations li {
+    background: #eef3f9;
+    margin-bottom: 5px;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ----------------------------- */
+/* ✅ ENTITY HIGHLIGHT COLORS */
+/* ----------------------------- */
+
+/* SYMPTOM */
+.symptom {
+    color: red;
+    font-weight: bold;
+}
+
+/* MEDICINE */
+.medicine {
+    color: green;
+    font-weight: bold;
+}
+
+/* DISEASE */
+.disease {
+    color: blue;
+    font-weight: bold;
+}
